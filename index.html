@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sari Bridal Salon | Luxury Bridal Salon & Makeup Studio Hyderabad</title>
+  <meta name="description" content="Sari Bridal Salon is Hyderabad's premier luxury bridal boutique and makeup studio in Latifabad. Expert bridal styling, HD makeup, engagement looks, and premium hair styling.">
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            salonBg: '#FFF8FB',
+            salonBgSec: '#FDEDF4',
+            salonAccent: '#D96A92',
+            salonGold: '#D4A373',
+            salonHighlight: '#FBE2EC',
+            salonCard: '#FFFFFF',
+            salonText: '#2D2D2D',
+            salonMuted: '#6D6D6D',
+            salonBorder: '#F3D9E5'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Playfair Display', 'serif'],
+            mono: ['JetBrains Mono', 'monospace']
+          },
+          boxShadow: {
+            'luxury': '0 20px 40px -10px rgba(217, 106, 146, 0.12)',
+            'luxury-lg': '0 30px 60px -15px rgba(217, 106, 146, 0.18)',
+            'gold-glow': '0 10px 25px -5px rgba(212, 163, 115, 0.3)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Google Fonts & Lucide Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-salonBg text-salonText antialiased">
+
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="bg-salonAccent text-white text-xs font-medium py-2.5 px-4 text-center tracking-widest uppercase">
+    ✨ Indulge in the Ultimate Bridal Experience • Book Your Bridal Look Now & Secure Your Wedding Date
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header id="main-header" class="sticky top-0 z-50 glass-nav py-5 transition-all duration-300 w-full">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+      <!-- LOGO -->
+      <a href="#" class="flex flex-col items-start group">
+        <span class="font-display text-2xl sm:text-3xl font-semibold tracking-wide text-salonAccent group-hover:text-salonGold transition-colors duration-300">Sari Bridal</span>
+        <span class="font-sans text-[10px] tracking-[0.25em] uppercase text-salonGold font-medium -mt-1">Salon & Makeup Studio</span>
+      </a>
+
+      <!-- DESKTOP NAV LINKS -->
+      <nav class="hidden lg:flex items-center space-x-8">
+        <a href="#about" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">About</a>
+        <a href="#services" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">Signature Services</a>
+        <a href="#journey" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">Journey</a>
+        <a href="#why-choose-us" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">Why Us</a>
+        <a href="#testimonials" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">Reviews</a>
+        <a href="#portfolio" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">Portfolio</a>
+        <a href="#contact" class="nav-link font-sans text-sm font-medium tracking-wide text-salonText hover:text-salonAccent transition-colors duration-200">Contact</a>
+      </nav>
+
+      <!-- CTA BUTTONS -->
+      <div class="hidden sm:flex items-center space-x-4">
+        <a href="tel:+923189009110" class="flex items-center space-x-2 text-sm font-medium text-salonAccent hover:text-salonGold transition-colors duration-200">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          <span>+92 318 9009110</span>
+        </a>
+        <a href="#booking-consultation" class="bg-salonAccent hover:bg-salonGold text-white font-sans text-sm font-medium px-5 py-2.5 rounded-full transition-all duration-300 hover:shadow-gold-glow">
+          Book Consultation
+        </a>
+      </div>
+
+      <!-- MOBILE MENU BUTTON -->
+      <button id="mobile-menu-btn" class="lg:hidden text-salonText hover:text-salonAccent p-1.5 focus:outline-none" aria-label="Toggle Navigation Menu" aria-expanded="false">
+        <svg class="burger-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        <svg class="close-icon w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+      </button>
+    </div>
+
+    <!-- MOBILE MENU DRAWER -->
+    <div id="mobile-menu" class="hidden lg:hidden glass-panel border-t border-salonBorder mt-3 px-4 py-6 space-y-4 absolute left-0 right-0 shadow-lg animate-float-short">
+      <nav class="flex flex-col space-y-4">
+        <a href="#about" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">About Us</a>
+        <a href="#services" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">Signature Services</a>
+        <a href="#journey" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">Bridal Journey</a>
+        <a href="#why-choose-us" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">Why Choose Us</a>
+        <a href="#testimonials" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">Bridal Testimonials</a>
+        <a href="#portfolio" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">Bridal Portfolio</a>
+        <a href="#contact" class="nav-link font-sans text-base font-medium text-salonText hover:text-salonAccent">Contact & Location</a>
+      </nav>
+      <div class="h-px bg-salonBorder my-4"></div>
+      <div class="flex flex-col gap-3">
+        <a href="tel:+923189009110" class="flex items-center justify-center space-x-2 text-sm font-semibold text-salonAccent py-2.5 rounded-full border border-salonBorder bg-white">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          <span>Call: +92 318 9009110</span>
+        </a>
+        <a href="#booking-consultation" class="bg-salonAccent text-white text-center font-medium text-sm py-3 rounded-full hover:bg-salonGold transition-colors">
+          Book Consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. HERO SECTION -->
+  <section id="hero" class="relative overflow-hidden min-h-[85vh] flex items-center pt-8 pb-16 sm:pb-24 bg-gradient-to-b from-salonBg to-salonBgSec">
+    <!-- Ambient Blur Gradients -->
+    <div class="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-salonHighlight opacity-40 blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-10 right-0 w-96 h-96 rounded-full bg-salonBorder opacity-30 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <!-- HERO TEXT CONTENT -->
+        <div class="lg:col-span-7 flex flex-col items-start space-y-6 sm:space-y-8 text-left">
+          <div class="inline-flex items-center space-x-2 bg-salonHighlight/60 border border-salonBorder px-4 py-1.5 rounded-full">
+            <span class="w-2 h-2 rounded-full bg-salonAccent animate-pulse"></span>
+            <span class="text-xs tracking-widest uppercase font-medium text-salonAccent">Latifabad's Premier Luxury Bridal Destination</span>
+          </div>
+
+          <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight text-salonText leading-[1.1] sm:leading-[1.15]">
+            Where Every Bride<br>
+            <span class="relative inline-block text-salonAccent">
+              Becomes Timeless.
+              <span class="absolute left-0 bottom-1 w-full h-[6px] bg-salonHighlight/70 -z-10 rounded"></span>
+            </span>
+          </h1>
+
+          <p class="font-sans text-base sm:text-lg text-salonMuted max-w-xl leading-relaxed">
+            Luxury bridal makeup, engagement styling, reception looks and premium beauty experiences designed for your most memorable wedding moments.
+          </p>
+
+          <!-- Action CTA Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+            <a href="#booking-consultation" class="bg-salonAccent hover:bg-salonGold text-white font-semibold text-center px-8 py-4 rounded-full transition-all duration-300 hover:shadow-luxury transform hover:-translate-y-0.5 text-base flex items-center justify-center space-x-2.5">
+              <i data-lucide="sparkles" class="w-5 h-5"></i>
+              <span>Book Bridal Consultation</span>
+            </a>
+            <a href="https://wa.me/923189009110?text=Hello%20Sari%20Bridal%20Salon%2C%20I%20would%20like%20to%20book%20a%20bridal%20consultation." target="_blank" rel="noopener noreferrer" class="bg-white border border-salonBorder hover:border-salonAccent text-salonText font-semibold text-center px-8 py-4 rounded-full transition-all duration-300 hover:bg-salonBgSec transform hover:-translate-y-0.5 text-base flex items-center justify-center space-x-2.5">
+              <i data-lucide="message-square" class="w-5 h-5 text-green-500"></i>
+              <span>Chat on WhatsApp</span>
+            </a>
+          </div>
+
+          <!-- Hero Statistics Row -->
+          <div class="pt-6 sm:pt-10 border-t border-salonBorder w-full grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="flex flex-col">
+              <span class="font-display text-3xl font-bold text-salonAccent">20+</span>
+              <span class="text-xs text-salonMuted uppercase tracking-wider font-medium mt-1">Happy Brides</span>
+            </div>
+            <div class="flex flex-col">
+              <div class="flex items-center space-x-1">
+                <span class="font-display text-3xl font-bold text-salonAccent">4.5</span>
+                <i data-lucide="star" class="w-5 h-5 fill-salonGold text-salonGold"></i>
+              </div>
+              <span class="text-xs text-salonMuted uppercase tracking-wider font-medium mt-1">Star Rating</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-display text-3xl font-bold text-salonAccent">Experts</span>
+              <span class="text-xs text-salonMuted uppercase tracking-wider font-medium mt-1">Bridal Specialists</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-display text-3xl font-bold text-salonAccent">Premium</span>
+              <span class="text-xs text-salonMuted uppercase tracking-wider font-medium mt-1">Makeup Studio</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO EDITORIAL PLACEHOLDER FRAME (Right side) -->
+        <div class="lg:col-span-5 flex justify-center items-center">
+          <div class="relative w-full max-w-[420px] aspect-[4/5] luxury-frame bg-white rounded-2xl shadow-luxury overflow-hidden animate-float">
+            <!-- Luxury gradient backdrop with bridal illustration overlay -->
+            <div class="absolute inset-0 bg-gradient-to-tr from-salonBgSec to-white opacity-80 z-0"></div>
+            
+            <!-- Fine gold thin lined border -->
+            <div class="absolute inset-4 border border-rose-gold/40 rounded-xl z-10 pointer-events-none"></div>
+            
+            <!-- Decorative content inside the placeholder representing high-end wedding graphics -->
+            <div class="absolute inset-0 flex flex-col justify-between p-8 z-20">
+              <!-- Decorative Top Header -->
+              <div class="flex justify-between items-center border-b border-salonBorder/60 pb-3">
+                <span class="text-[9px] tracking-[0.3em] uppercase text-salonMuted font-mono">ESTD 2020</span>
+                <span class="text-[9px] tracking-[0.3em] uppercase text-salonAccent font-semibold font-sans">SARI BRIDAL COUTURE</span>
+              </div>
+
+              <!-- Vector Art / Emblem Overlay representing elegant bride sketch or boutique logo -->
+              <div class="flex-grow flex flex-col justify-center items-center text-center py-6">
+                <!-- Silhouette Circle Frame -->
+                <div class="w-44 h-44 rounded-full border border-rose-gold/40 flex items-center justify-center p-2 mb-4 bg-salonHighlight/40">
+                  <div class="w-full h-full rounded-full border border-dashed border-salonAccent/30 flex items-center justify-center bg-white">
+                    <!-- Clean SVG Silhouette illustration of a Bride with Crown / Veil -->
+                    <svg class="w-24 h-24 text-salonAccent" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M12 4C8.686 4 6 6.686 6 10C6 11.832 6.822 13.473 8.113 14.58C7.458 15.352 7 16.381 7 17.5V20H17V17.5C17 16.381 16.542 15.352 15.887 14.58C17.178 13.473 18 11.832 18 10C18 6.686 15.314 4 12 4Z" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+                      <path d="M8 17.5C8 16.119 9.791 15 12 15C14.209 15 16 16.119 16 17.5" stroke="currentColor" stroke-width="1"/>
+                      <path d="M12 4.5V3M10 5L10.5 3M14 5L13.5 3" stroke="#D4A373" stroke-width="1.5" stroke-linecap="round"/>
+                      <path d="M6 10C6 7 12 5 12 5C12 5 18 7 18 10C18 13 15 17 12 17C9 17 6 13 6 10Z" stroke="currentColor" stroke-width="0.75" stroke-dasharray="1 1"/>
+                      <circle cx="12" cy="10" r="1.5" fill="#D4A373"/>
+                    </svg>
+                  </div>
+                </div>
+                <h3 class="font-display italic text-xl text-salonText">The Signature Glow</h3>
+                <p class="text-[11px] text-salonMuted uppercase tracking-widest mt-1">Designed with Premium International Cosmetics</p>
+              </div>
+
+              <!-- Decorative Footer Row -->
+              <div class="border-t border-salonBorder/60 pt-4 flex justify-between items-center">
+                <div class="flex flex-col items-start">
+                  <span class="text-[10px] text-salonAccent font-semibold tracking-wider font-sans uppercase">LUXURY MAKEUP STUDIO</span>
+                  <span class="text-[9px] text-salonMuted font-mono">LATIFABAD HYDERABAD</span>
+                </div>
+                <div class="w-8 h-8 rounded-full border border-salonAccent/40 flex items-center justify-center">
+                  <i data-lucide="check" class="w-4 h-4 text-salonAccent"></i>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Shimmer Highlight Effect -->
+            <div class="vignette-overlay absolute inset-0 z-10 pointer-events-none"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT US SECTION -->
+  <section id="about" class="py-20 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <!-- Grid Left: About Images Placeholders -->
+        <div class="reveal-on-scroll flex flex-col sm:flex-row gap-6">
+          <div class="flex-1 space-y-6">
+            <!-- About Card 1 -->
+            <div class="luxury-frame bg-salonBgSec rounded-xl aspect-[4/5] overflow-hidden shadow-md flex flex-col justify-between p-6">
+              <div class="flex justify-between items-start">
+                <i data-lucide="crown" class="w-6 h-6 text-salonAccent"></i>
+                <span class="text-[10px] font-mono tracking-widest text-salonMuted">COUTURE</span>
+              </div>
+              <div>
+                <h4 class="font-display text-2xl text-salonText italic mb-1">Our Philosophy</h4>
+                <p class="text-xs text-salonMuted leading-relaxed">Emphasizing natural elegance, refined definitions, and lightweight wear that lasts the entire celebration.</p>
+              </div>
+            </div>
+            <!-- About Card 2 (Small) -->
+            <div class="border border-salonBorder bg-salonBg/50 p-6 rounded-xl flex items-center space-x-4">
+              <div class="bg-salonHighlight p-3 rounded-full">
+                <i data-lucide="heart" class="w-6 h-6 text-salonAccent"></i>
+              </div>
+              <div>
+                <h5 class="font-sans font-bold text-sm text-salonText">20+ Satisfied Celebrities & Brides</h5>
+                <p class="text-xs text-salonMuted">Providing outstanding premium looks for Hyderabad's grand weddings.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex-1 lg:mt-12 space-y-6">
+            <!-- About Card 3 -->
+            <div class="luxury-frame bg-white rounded-xl aspect-[4/5] overflow-hidden shadow-md flex flex-col justify-between p-6">
+              <div class="flex justify-between items-start">
+                <i data-lucide="gem" class="w-6 h-6 text-salonGold"></i>
+                <span class="text-[10px] font-mono tracking-widest text-salonMuted">STUDIO</span>
+              </div>
+              <div>
+                <h4 class="font-display text-2xl text-salonText italic mb-1">Elite Cosmetics</h4>
+                <p class="text-xs text-salonMuted leading-relaxed">Exclusively curated global brands including Charlotte Tilbury, MAC, Chanel, Estée Lauder, Dior, and Anastasia Beverly Hills.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grid Right: About Content -->
+        <div class="reveal-on-scroll reveal-delay-1 flex flex-col justify-center space-y-6 text-left">
+          <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">Inside Sari Bridal Salon</span>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-salonText leading-tight">
+            Elevating Bridal Beauty Into An Art Form.
+          </h2>
+          <div class="w-16 h-[2px] bg-salonGold"></div>
+          
+          <p class="text-salonMuted leading-relaxed">
+            Sari Bridal Salon is Hyderabad’s absolute sanctuary of premium wedding aesthetics. Tucked beautifully inside Latifabad, our high-end boutique caters to sophisticated, contemporary brides who demand more than a traditional makeup appointment—they expect an editorial masterpiece.
+          </p>
+          
+          <p class="text-salonMuted leading-relaxed">
+            Led by professional makeup specialists equipped with elite techniques, we craft custom-tailored bridal makeups, reception styling, and hair transformations that highlight your unique bone structure and skin tone. We firmly reject cookie-cutter styling, ensuring that each brushstroke enhances your natural grace to last beautifully through cameras and candlelights alike.
+          </p>
+
+          <!-- Featured Editorial Quote -->
+          <blockquote class="border-l-4 border-salonAccent pl-4 py-1 italic font-display text-lg text-salonText font-medium bg-salonBgSec/40 pr-3 rounded-r">
+            "We believe your wedding day makeup shouldn't just look perfect—it should feel like an extension of your soul's pure elegance."
+          </blockquote>
+
+          <div class="pt-4 flex items-center space-x-6">
+            <div class="flex items-center space-x-2.5">
+              <div class="w-10 h-10 rounded-full bg-salonHighlight flex items-center justify-center text-salonAccent">
+                <i data-lucide="award" class="w-5 h-5"></i>
+              </div>
+              <span class="text-sm font-semibold text-salonText">Certified Makeup Artists</span>
+            </div>
+            <div class="flex items-center space-x-2.5">
+              <div class="w-10 h-10 rounded-full bg-salonHighlight flex items-center justify-center text-salonAccent">
+                <i data-lucide="shield-check" class="w-5 h-5"></i>
+              </div>
+              <span class="text-sm font-semibold text-salonText">100% Premium Products Only</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. SIGNATURE BRIDAL SERVICES -->
+  <section id="services" class="py-20 bg-salonBgSec/50 relative">
+    <div class="absolute inset-0 bg-gradient-to-b from-transparent to-salonBg/30 pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">The Bridal Menu</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-salonText mt-2">Signature Bridal Services</h2>
+        <div class="w-16 h-[2px] bg-salonGold mx-auto mt-4 mb-5"></div>
+        <p class="text-salonMuted text-sm sm:text-base leading-relaxed">
+          Explore our professionally tailored luxury makeup packages and bridal services designed to ensure your complete peace of mind and breathtaking perfection.
+        </p>
+      </div>
+
+      <!-- Services Grid (10 Services) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Service 1: Bridal Makeup -->
+        <div class="service-card reveal-on-scroll bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="crown" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonHighlight text-salonAccent px-2.5 py-1 rounded-full font-bold uppercase">Signature Elite</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Bridal Makeup</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Our hallmark wedding day transformation. Includes deep luxury skin preparation, customized contours, editorial eyes, and heavy lash extensions using ultra-premium global cosmetics.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Premium Package</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Bridal Makeup">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 2: Engagement Makeup -->
+        <div class="service-card reveal-on-scroll reveal-delay-1 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="sparkles" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonBg text-salonGold px-2.5 py-1 rounded-full font-bold uppercase">Graceful</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Engagement Makeup</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Soft, luminous, and elegant look tailored perfectly for your rings ceremony. We focus on lightweight bases and a soft, captivating rosy glow that looks fabulous in photography.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Specialist Package</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Engagement Makeup">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 3: Walima Makeup -->
+        <div class="service-card reveal-on-scroll reveal-delay-2 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="flower" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonHighlight text-salonAccent px-2.5 py-1 rounded-full font-bold uppercase">Sophisticated</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Walima Makeup</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              An angelic, premium reception layout utilizing metallic rose gold shimmers, glass skin hydration, and perfect contour highlights that align gracefully with walima pastel outfits.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Bridal Classic</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Walima Makeup">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 4: Reception Makeup -->
+        <div class="service-card reveal-on-scroll bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="gem" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonBg text-salonGold px-2.5 py-1 rounded-full font-bold uppercase">Royal</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Reception Makeup</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Bold editorial eye-styling combined with sharp highlight definitions, customized to match majestic bridal gowns and high-contrast night-time illumination.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Bespoke Styling</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Reception Makeup">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 5: Party Makeup -->
+        <div class="service-card reveal-on-scroll reveal-delay-1 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="heart" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonHighlight text-salonAccent px-2.5 py-1 rounded-full font-bold uppercase">Modern</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Party Makeup</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Beautiful, photogenic makeup for bridesmaids, wedding guests, or private festive dinners. Fast application utilizing premium, non-oxidizing, oil-free bases.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Chic Look</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Party Makeup">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 6: HD Makeup -->
+        <div class="service-card reveal-on-scroll reveal-delay-2 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="video" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonBg text-salonGold px-2.5 py-1 rounded-full font-bold uppercase">Photogenic</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">HD Makeup</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Specialized high-definition light diffusing makeup. Completely covers skin textures, pores, and shadows, appearing entirely natural and seamless under high-resolution cameras.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Ultra Precision</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="HD Makeup">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 7: Hair Styling -->
+        <div class="service-card reveal-on-scroll bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="scissors" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonHighlight text-salonAccent px-2.5 py-1 rounded-full font-bold uppercase">Stylist</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Hair Styling</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Professional blowouts, gorgeous waves, soft Hollywood curls, or structural buns designed to hold high-volume hair textures throughout your entire celebration.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Salon Core</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Hair Styling">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 8: Bridal Hair Styling -->
+        <div class="service-card reveal-on-scroll reveal-delay-1 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="wand-2" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonBg text-salonGold px-2.5 py-1 rounded-full font-bold uppercase">Couture</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Bridal Hair Styling</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Bespoke royal bridal updos, intricate braids with flower settings, or voluminous traditional styling perfectly engineered to support heavy dupatta or jewelry weights securely.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Royal Crown</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Bridal Hair Styling">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 9: Saree Draping -->
+        <div class="service-card reveal-on-scroll reveal-delay-2 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="bg-salonHighlight/60 p-3.5 rounded-2xl text-salonAccent">
+                <i data-lucide="layers" class="w-7 h-7"></i>
+              </div>
+              <span class="text-[10px] font-mono tracking-widest bg-salonHighlight text-salonAccent px-2.5 py-1 rounded-full font-bold uppercase">Classic</span>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Saree Draping</h3>
+            <p class="text-salonMuted text-sm leading-relaxed mb-6">
+              Perfect pleat alignment and drapery styling of Saree, Lehenga, or Dupatta pinning, completed with exceptional structural precision to allow comfortable elegance and secure body movement.
+            </p>
+          </div>
+          <div class="pt-6 border-t border-salonBorder flex items-center justify-between">
+            <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest">Traditional Drape</span>
+            <button class="service-booking-trigger text-xs font-bold text-salonGold hover:text-salonAccent transition-colors uppercase tracking-widest flex items-center space-x-1.5" data-service="Saree Draping">
+              <span>Book Look</span>
+              <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Service 10: Luxury Bridal Consultation -->
+        <div class="service-card reveal-on-scroll bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder hover:shadow-luxury-lg transition-all duration-300 flex flex-col justify-between md:col-span-2 lg:col-span-3">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+            <div class="lg:col-span-8">
+              <div class="flex items-center space-x-3 mb-4">
+                <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent">
+                  <i data-lucide="speech" class="w-6 h-6"></i>
+                </div>
+                <span class="text-xs font-mono tracking-widest bg-salonHighlight text-salonAccent px-3 py-1 rounded-full font-bold uppercase">Complimentary</span>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-salonText mb-2">Luxury Bridal Consultation</h3>
+              <p class="text-salonMuted text-sm leading-relaxed max-w-2xl">
+                A personal sit-down session with our head styling director. We examine your facial structure, gown details, color motifs, and skin conditions to design your tailored dream wedding look.
+              </p>
+            </div>
+            <div class="lg:col-span-4 flex justify-end">
+              <button class="service-booking-trigger w-full lg:w-auto bg-salonAccent hover:bg-salonGold text-white font-semibold px-8 py-3.5 rounded-full transition-all duration-300 hover:shadow-gold-glow uppercase text-xs tracking-widest" data-service="Luxury Bridal Consultation">
+                Schedule Appointment
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. BRIDAL JOURNEY -->
+  <section id="journey" class="py-20 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">The Curation Process</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-salonText mt-2">Your Bridal Journey</h2>
+        <div class="w-16 h-[2px] bg-salonGold mx-auto mt-4 mb-5"></div>
+        <p class="text-salonMuted text-sm sm:text-base leading-relaxed">
+          From the initial consultation to your grand entrance, discover how we meticulously construct your customized bridal transformation step-by-step.
+        </p>
+      </div>
+
+      <!-- Horizontal Timeline Steps (Responsive Grid) -->
+      <div class="grid grid-cols-1 md:grid-cols-5 gap-8 relative">
+        <!-- Connecting Line for Desktop -->
+        <div class="hidden md:block absolute top-[44px] left-[10%] right-[10%] h-[1px] bg-gradient-to-r from-salonAccent via-salonGold to-salonAccent/30 -z-10"></div>
+        
+        <!-- Step 1 -->
+        <div class="reveal-on-scroll flex flex-col items-center text-center space-y-4">
+          <div class="w-16 h-16 rounded-full bg-salonHighlight border-2 border-salonAccent text-salonAccent flex items-center justify-center font-display text-2xl font-bold shadow-md transition-transform duration-300 hover:scale-110 z-10">
+            1
+          </div>
+          <div class="space-y-1.5 px-2">
+            <h3 class="font-sans font-bold text-base text-salonText">Personalized Consultation</h3>
+            <p class="text-xs text-salonMuted leading-relaxed">Detailed skincare audit, face shape mapping, and dress matching analysis.</p>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="reveal-on-scroll reveal-delay-1 flex flex-col items-center text-center space-y-4">
+          <div class="w-16 h-16 rounded-full bg-salonHighlight border-2 border-salonGold text-salonGold flex items-center justify-center font-display text-2xl font-bold shadow-md transition-transform duration-300 hover:scale-110 z-10">
+            2
+          </div>
+          <div class="space-y-1.5 px-2">
+            <h3 class="font-sans font-bold text-base text-salonText">Customized Bridal Look</h3>
+            <p class="text-xs text-salonMuted leading-relaxed">Personal digital swatch selection mapping lip, eye, contour styles to your look.</p>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="reveal-on-scroll reveal-delay-2 flex flex-col items-center text-center space-y-4">
+          <div class="w-16 h-16 rounded-full bg-salonHighlight border-2 border-salonAccent text-salonAccent flex items-center justify-center font-display text-2xl font-bold shadow-md transition-transform duration-300 hover:scale-110 z-10">
+            3
+          </div>
+          <div class="space-y-1.5 px-2">
+            <h3 class="font-sans font-bold text-base text-salonText">Premium Cosmetics</h3>
+            <p class="text-xs text-salonMuted leading-relaxed">Handpicked premium product selections optimized for longwear cameras.</p>
+          </div>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="reveal-on-scroll reveal-delay-3 flex flex-col items-center text-center space-y-4">
+          <div class="w-16 h-16 rounded-full bg-salonHighlight border-2 border-salonGold text-salonGold flex items-center justify-center font-display text-2xl font-bold shadow-md transition-transform duration-300 hover:scale-110 z-10">
+            4
+          </div>
+          <div class="space-y-1.5 px-2">
+            <h3 class="font-sans font-bold text-base text-salonText">Professional Artists</h3>
+            <p class="text-xs text-salonMuted leading-relaxed">Surgical brush mastery applied by Latifabad's certified wedding specialists.</p>
+          </div>
+        </div>
+
+        <!-- Step 5 -->
+        <div class="reveal-on-scroll reveal-delay-4 flex flex-col items-center text-center space-y-4">
+          <div class="w-16 h-16 rounded-full bg-salonAccent text-white flex items-center justify-center font-display text-2xl font-bold shadow-md transition-transform duration-300 hover:scale-110 z-10">
+            5
+          </div>
+          <div class="space-y-1.5 px-2">
+            <h3 class="font-sans font-bold text-base text-salonText">Wedding Day Assistance</h3>
+            <p class="text-xs text-salonMuted leading-relaxed">Dupatta framing, jewelry lock adjustments, and photo-ready setting spray.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. WHY CHOOSE US -->
+  <section id="why-choose-us" class="py-20 bg-salonBgSec/30 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-16 reveal-on-scroll">
+        <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">Our Distinctions</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-salonText mt-2">Why Choose Sari Bridal Salon</h2>
+        <div class="w-16 h-[2px] bg-salonGold mx-auto mt-4 mb-5"></div>
+        <p class="text-salonMuted text-sm sm:text-base leading-relaxed">
+          Discover why Hyderabad's elegant families repeatedly trust our team with their most important memories and bridal styles.
+        </p>
+      </div>
+
+      <!-- Bento Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Bento 1: Reviews & Ratings -->
+        <div class="reveal-on-scroll bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder md:col-span-2 flex flex-col justify-between">
+          <div class="flex flex-col sm:flex-row justify-between items-start gap-4">
+            <div>
+              <div class="flex items-center space-x-1 mb-2">
+                <i data-lucide="star" class="w-5 h-5 fill-salonGold text-salonGold"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-salonGold text-salonGold"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-salonGold text-salonGold"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-salonGold text-salonGold"></i>
+                <i data-lucide="star" class="w-5 h-5 fill-salonGold text-salonGold"></i>
+                <span class="text-sm font-bold text-salonText ml-1">4.5 Stars</span>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-salonText mb-2">20+ Highly Praised Reviews</h3>
+              <p class="text-salonMuted text-sm leading-relaxed max-w-md">
+                We maintain an outstanding reputation in Latifabad, Hyderabad, built purely on exceptional artistry, sanitary procedures, and respectful, stress-free hospitality.
+              </p>
+            </div>
+            <!-- Huge Visual Count -->
+            <div class="text-salonAccent font-display text-7xl font-bold leading-none select-none opacity-20 self-end sm:self-auto">
+              4.5
+            </div>
+          </div>
+          <div class="pt-6 mt-6 border-t border-salonBorder flex items-center justify-between text-xs font-semibold text-salonMuted">
+            <span>Verify on Google Maps Directory</span>
+            <a href="#contact" class="text-salonAccent hover:text-salonGold flex items-center space-x-1">
+              <span>View Map</span>
+              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Bento 2: Bridal Experts -->
+        <div class="reveal-on-scroll reveal-delay-1 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder flex flex-col justify-between">
+          <div>
+            <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent w-12 h-12 flex items-center justify-center mb-6">
+              <i data-lucide="user-check" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Bridal Makeup Experts</h3>
+            <p class="text-salonMuted text-sm leading-relaxed">
+              Our artists hold premium certifications and regularly train in international contouring styles, HD airbrush techniques, and skin-tone chemistry.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest pt-6 border-t border-salonBorder">Highly Qualified</span>
+        </div>
+
+        <!-- Bento 3: Luxury Beauty Products -->
+        <div class="reveal-on-scroll bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder flex flex-col justify-between">
+          <div>
+            <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent w-12 h-12 flex items-center justify-center mb-6">
+              <i data-lucide="pocket" class="w-6 h-6"></i>
+            </div>
+            <h3 class="font-display text-xl sm:text-2xl font-bold text-salonText mb-3">Luxury Beauty Products</h3>
+            <p class="text-salonMuted text-sm leading-relaxed">
+              Zero compromises. We strictly apply genuine makeup products from Dior, Chanel, Charlotte Tilbury, MAC, and Estée Lauder to avoid allergies or patches.
+            </p>
+          </div>
+          <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest pt-6 border-t border-salonBorder">100% Authentic Only</span>
+        </div>
+
+        <!-- Bento 4: Elegance & Details -->
+        <div class="reveal-on-scroll reveal-delay-1 bg-white p-8 rounded-2xl shadow-luxury border border-salonBorder md:col-span-2 flex flex-col justify-between">
+          <div class="flex flex-col sm:flex-row justify-between items-start gap-4">
+            <div>
+              <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent w-12 h-12 flex items-center justify-center mb-6">
+                <i data-lucide="palette" class="w-6 h-6"></i>
+              </div>
+              <h3 class="font-display text-2xl font-bold text-salonText mb-2">Personalized Experience & Elegant Bridal Styling</h3>
+              <p class="text-salonMuted text-sm leading-relaxed max-w-lg">
+                We limit bridal bookings to small, private counts per calendar day. This allows our artists to spend hours focusing on your face without rush, ensuring an elegant, peaceful environment.
+              </p>
+            </div>
+            <div class="text-salonGold font-display text-7xl font-bold leading-none select-none opacity-20 self-end sm:self-auto">
+              100%
+            </div>
+          </div>
+          <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest pt-6 mt-6 border-t border-salonBorder">Bespoke Dedication</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. BRIDAL TESTIMONIALS -->
+  <section id="testimonials" class="py-20 bg-white relative overflow-hidden">
+    <!-- Visual Ambient Blur Elements -->
+    <div class="absolute -top-32 right-0 w-80 h-80 rounded-full bg-salonHighlight opacity-30 blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
+      
+      <!-- Section Header -->
+      <div class="text-center mb-12 reveal-on-scroll">
+        <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">True Love Stories</span>
+        <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-salonText mt-2">Bridal Testimonials</h2>
+        <div class="w-12 h-[2px] bg-salonGold mx-auto mt-3 mb-4"></div>
+      </div>
+
+      <!-- Testimonial Slider Wrapper -->
+      <div class="relative luxury-frame bg-salonBg rounded-3xl p-8 sm:p-12 shadow-luxury overflow-hidden min-h-[300px] flex items-center">
+        <!-- Accent floral icon -->
+        <div class="absolute top-6 right-8 text-salonAccent/10 select-none pointer-events-none">
+          <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15.5h-2v-2h2v2zm0-4.5h-2V7h2v6z"/></svg>
+        </div>
+
+        <!-- 4 Testimonials -->
+        <div class="w-full">
+          
+          <!-- Slide 1 -->
+          <div class="testimonial-slide flex flex-col items-center text-center space-y-6 transition-all duration-500">
+            <div class="flex items-center space-x-1 text-salonGold">
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+            </div>
+            <p class="font-display italic text-lg sm:text-xl text-salonText leading-relaxed">
+              "My bridal look was beyond my expectations! The base was so lightweight and natural, yet it looked incredibly flawless in our high-res wedding photos. Highly recommend their HD makeup!"
+            </p>
+            <div class="flex flex-col items-center">
+              <span class="font-sans font-bold text-salonText">Ayesha Malik</span>
+              <span class="text-xs text-salonAccent tracking-widest uppercase mt-0.5">Classic Walima Bride</span>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide hidden flex-col items-center text-center space-y-6 transition-all duration-500">
+            <div class="flex items-center space-x-1 text-salonGold">
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+            </div>
+            <p class="font-display italic text-lg sm:text-xl text-salonText leading-relaxed">
+              "Their makeup artistry is absolute magic. I booked them for my ring ceremony and the glowing look lasted for hours. No patchiness, no irritation. The products they used were purely high-end."
+            </p>
+            <div class="flex flex-col items-center">
+              <span class="font-sans font-bold text-salonText">Sana Ahmed</span>
+              <span class="text-xs text-salonAccent tracking-widest uppercase mt-0.5">Elegant Engagement Bride</span>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide hidden flex-col items-center text-center space-y-6 transition-all duration-500">
+            <div class="flex items-center space-x-1 text-salonGold">
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+            </div>
+            <p class="font-display italic text-lg sm:text-xl text-salonText leading-relaxed">
+              "Sari Bridal Salon is the best makeup studio in Hyderabad. They took the time to study my face cut, drape my heavy lehenga beautifully, and set my dupatta so securely that I danced with total confidence."
+            </p>
+            <div class="flex flex-col items-center">
+              <span class="font-sans font-bold text-salonText">Zainab Siddiqui</span>
+              <span class="text-xs text-salonAccent tracking-widest uppercase mt-0.5">Royal Reception Bride</span>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="testimonial-slide hidden flex-col items-center text-center space-y-6 transition-all duration-500">
+            <div class="flex items-center space-x-1 text-salonGold">
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+              <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+            </div>
+            <p class="font-display italic text-lg sm:text-xl text-salonText leading-relaxed">
+              "Very friendly and professional! They gave me the absolute look of my dreams for our party event. I loved the premium hairstyle and contour details. Recommend all brides-to-be to visit them."
+            </p>
+            <div class="flex flex-col items-center">
+              <span class="font-sans font-bold text-salonText">Mariam Yousuf</span>
+              <span class="text-xs text-salonAccent tracking-widest uppercase mt-0.5">Celebration Party Guest</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Slider Controls Navigation -->
+        <div class="absolute bottom-4 left-0 right-0 flex justify-center space-x-4">
+          <button id="prev-testimonial" class="w-9 h-9 rounded-full bg-white text-salonAccent hover:bg-salonAccent hover:text-white transition-all duration-300 flex items-center justify-center border border-salonBorder shadow-sm focus:outline-none" aria-label="Previous Testimonial">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <button id="next-testimonial" class="w-9 h-9 rounded-full bg-white text-salonAccent hover:bg-salonAccent hover:text-white transition-all duration-300 flex items-center justify-center border border-salonBorder shadow-sm focus:outline-none" aria-label="Next Testimonial">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 7. BRIDAL PORTFOLIO -->
+  <section id="portfolio" class="py-20 bg-salonBgSec/40 relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-12 reveal-on-scroll">
+        <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">Editorial Lookbook</span>
+        <h2 class="font-display text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-salonText mt-2">Bridal Portfolio</h2>
+        <div class="w-16 h-[2px] bg-salonGold mx-auto mt-4 mb-5"></div>
+        <p class="text-salonMuted text-sm sm:text-base leading-relaxed">
+          Admire our portfolio placeholders designed like luxury editorial frames. These showcase cards demonstrate the exquisite styling structures available for replacement with your customized bridal imagery.
+        </p>
+      </div>
+
+      <!-- Portfolio Category Filter Buttons -->
+      <div class="flex flex-wrap justify-center gap-3 mb-12 reveal-on-scroll">
+        <button class="portfolio-filter-btn px-6 py-2 rounded-full font-sans text-xs uppercase font-semibold tracking-wider transition-all duration-300 bg-salonAccent text-white focus:outline-none" data-filter="all">
+          All Looks
+        </button>
+        <button class="portfolio-filter-btn px-6 py-2 rounded-full font-sans text-xs uppercase font-semibold tracking-wider transition-all duration-300 bg-white text-salonMuted border border-salonBorder hover:border-salonAccent focus:outline-none" data-filter="bridal">
+          Bridal Makeup
+        </button>
+        <button class="portfolio-filter-btn px-6 py-2 rounded-full font-sans text-xs uppercase font-semibold tracking-wider transition-all duration-300 bg-white text-salonMuted border border-salonBorder hover:border-salonAccent focus:outline-none" data-filter="engagement">
+          Engagement
+        </button>
+        <button class="portfolio-filter-btn px-6 py-2 rounded-full font-sans text-xs uppercase font-semibold tracking-wider transition-all duration-300 bg-white text-salonMuted border border-salonBorder hover:border-salonAccent focus:outline-none" data-filter="reception">
+          Walima & Reception
+        </button>
+        <button class="portfolio-filter-btn px-6 py-2 rounded-full font-sans text-xs uppercase font-semibold tracking-wider transition-all duration-300 bg-white text-salonMuted border border-salonBorder hover:border-salonAccent focus:outline-none" data-filter="party">
+          Party Styling
+        </button>
+      </div>
+
+      <!-- Portfolio Interactive Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        
+        <!-- Look 1: Royal Barat Bride -->
+        <div class="portfolio-item group reveal-on-scroll bg-white rounded-2xl overflow-hidden shadow-luxury border border-salonBorder transition-transform duration-500 hover:scale-[1.02]" data-category="bridal">
+          <div class="relative aspect-[3/4] bg-gradient-to-tr from-salonBgSec to-white flex flex-col justify-between p-6">
+            <!-- Double thin decorative border inside -->
+            <div class="absolute inset-4 border border-rose-gold/30 rounded-xl pointer-events-none transition-transform duration-500 group-hover:scale-95"></div>
+            
+            <!-- Graphic content representation -->
+            <div class="absolute inset-0 flex items-center justify-center p-8 z-10">
+              <svg class="w-20 h-20 text-salonAccent opacity-40 group-hover:scale-110 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z"/>
+                <circle cx="12" cy="12" r="3" fill="#D4A373" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <div class="relative z-20 flex justify-between items-start border-b border-salonBorder/50 pb-2">
+              <span class="text-[9px] font-mono tracking-widest text-salonMuted">LOOK 01</span>
+              <span class="text-[10px] font-sans font-bold text-salonAccent uppercase tracking-widest">Royal Barat Look</span>
+            </div>
+
+            <div class="relative z-20 pt-16">
+              <h3 class="font-display italic text-2xl text-salonText mb-1">Traditional Majesty</h3>
+              <p class="text-xs text-salonMuted mb-4">Deep crimson shadows, rich contours, and high-shine glitter lips.</p>
+              <button class="service-booking-trigger text-xs font-bold text-salonAccent hover:text-salonGold uppercase tracking-widest flex items-center space-x-1.5" data-service="Bridal Makeup">
+                <span>Inquire Custom Look</span>
+                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+            <div class="vignette-overlay absolute inset-0 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Look 2: Rose Gold Walima Bride -->
+        <div class="portfolio-item group reveal-on-scroll reveal-delay-1 bg-white rounded-2xl overflow-hidden shadow-luxury border border-salonBorder transition-transform duration-500 hover:scale-[1.02]" data-category="reception">
+          <div class="relative aspect-[3/4] bg-gradient-to-tr from-salonHighlight to-white flex flex-col justify-between p-6" data-category="reception">
+            <div class="absolute inset-4 border border-rose-gold/30 rounded-xl pointer-events-none transition-transform duration-500 group-hover:scale-95"></div>
+            
+            <div class="absolute inset-0 flex items-center justify-center p-8 z-10">
+              <svg class="w-20 h-20 text-salonAccent opacity-40 group-hover:scale-110 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z"/>
+                <circle cx="12" cy="12" r="3" fill="#D4A373" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <div class="relative z-20 flex justify-between items-start border-b border-salonBorder/50 pb-2">
+              <span class="text-[9px] font-mono tracking-widest text-salonMuted">LOOK 02</span>
+              <span class="text-[10px] font-sans font-bold text-salonAccent uppercase tracking-widest">Walima Pastel Look</span>
+            </div>
+
+            <div class="relative z-20 pt-16">
+              <h3 class="font-display italic text-2xl text-salonText mb-1">Celestial Pastel</h3>
+              <p class="text-xs text-salonMuted mb-4">Shimmering champagne lids, delicate pink blush, and glazed glass lip contours.</p>
+              <button class="service-booking-trigger text-xs font-bold text-salonAccent hover:text-salonGold uppercase tracking-widest flex items-center space-x-1.5" data-service="Walima Makeup">
+                <span>Inquire Custom Look</span>
+                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+            <div class="vignette-overlay absolute inset-0 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Look 3: Velvet Reception Goddess -->
+        <div class="portfolio-item group reveal-on-scroll reveal-delay-2 bg-white rounded-2xl overflow-hidden shadow-luxury border border-salonBorder transition-transform duration-500 hover:scale-[1.02]" data-category="reception">
+          <div class="relative aspect-[3/4] bg-gradient-to-tr from-salonBgSec to-white flex flex-col justify-between p-6">
+            <div class="absolute inset-4 border border-rose-gold/30 rounded-xl pointer-events-none transition-transform duration-500 group-hover:scale-95"></div>
+            
+            <div class="absolute inset-0 flex items-center justify-center p-8 z-10">
+              <svg class="w-20 h-20 text-salonAccent opacity-40 group-hover:scale-110 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z"/>
+                <circle cx="12" cy="12" r="3" fill="#D4A373" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <div class="relative z-20 flex justify-between items-start border-b border-salonBorder/50 pb-2">
+              <span class="text-[9px] font-mono tracking-widest text-salonMuted">LOOK 03</span>
+              <span class="text-[10px] font-sans font-bold text-salonAccent uppercase tracking-widest">Reception Glamour</span>
+            </div>
+
+            <div class="relative z-20 pt-16">
+              <h3 class="font-display italic text-2xl text-salonText mb-1">Editorial Velvet</h3>
+              <p class="text-xs text-salonMuted mb-4">Deep smoky definition, sharp cheek highlight structures, and classic crimson matte lips.</p>
+              <button class="service-booking-trigger text-xs font-bold text-salonAccent hover:text-salonGold uppercase tracking-widest flex items-center space-x-1.5" data-service="Reception Makeup">
+                <span>Inquire Custom Look</span>
+                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+            <div class="vignette-overlay absolute inset-0 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Look 4: Dewy Ring Ceremony Glow -->
+        <div class="portfolio-item group reveal-on-scroll bg-white rounded-2xl overflow-hidden shadow-luxury border border-salonBorder transition-transform duration-500 hover:scale-[1.02]" data-category="engagement">
+          <div class="relative aspect-[3/4] bg-gradient-to-tr from-salonHighlight to-white flex flex-col justify-between p-6">
+            <div class="absolute inset-4 border border-rose-gold/30 rounded-xl pointer-events-none transition-transform duration-500 group-hover:scale-95"></div>
+            
+            <div class="absolute inset-0 flex items-center justify-center p-8 z-10">
+              <svg class="w-20 h-20 text-salonAccent opacity-40 group-hover:scale-110 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z"/>
+                <circle cx="12" cy="12" r="3" fill="#D4A373" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <div class="relative z-20 flex justify-between items-start border-b border-salonBorder/50 pb-2">
+              <span class="text-[9px] font-mono tracking-widest text-salonMuted">LOOK 04</span>
+              <span class="text-[10px] font-sans font-bold text-salonAccent uppercase tracking-widest">Engagement Luster</span>
+            </div>
+
+            <div class="relative z-20 pt-16">
+              <h3 class="font-display italic text-2xl text-salonText mb-1">Luminous Dewdrop</h3>
+              <p class="text-xs text-salonMuted mb-4">Highly hydrated glass skin, delicate winged eyeliner, and glossy berry lips.</p>
+              <button class="service-booking-trigger text-xs font-bold text-salonAccent hover:text-salonGold uppercase tracking-widest flex items-center space-x-1.5" data-service="Engagement Makeup">
+                <span>Inquire Custom Look</span>
+                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+            <div class="vignette-overlay absolute inset-0 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Look 5: Classic Shehnai Sangeet look -->
+        <div class="portfolio-item group reveal-on-scroll reveal-delay-1 bg-white rounded-2xl overflow-hidden shadow-luxury border border-salonBorder transition-transform duration-500 hover:scale-[1.02]" data-category="bridal">
+          <div class="relative aspect-[3/4] bg-gradient-to-tr from-salonBgSec to-white flex flex-col justify-between p-6">
+            <div class="absolute inset-4 border border-rose-gold/30 rounded-xl pointer-events-none transition-transform duration-500 group-hover:scale-95"></div>
+            
+            <div class="absolute inset-0 flex items-center justify-center p-8 z-10">
+              <svg class="w-20 h-20 text-salonAccent opacity-40 group-hover:scale-110 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z"/>
+                <circle cx="12" cy="12" r="3" fill="#D4A373" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <div class="relative z-20 flex justify-between items-start border-b border-salonBorder/50 pb-2">
+              <span class="text-[9px] font-mono tracking-widest text-salonMuted">LOOK 05</span>
+              <span class="text-[10px] font-sans font-bold text-salonAccent uppercase tracking-widest">Sangeet Celebration</span>
+            </div>
+
+            <div class="relative z-20 pt-16">
+              <h3 class="font-display italic text-2xl text-salonText mb-1">Boho Festive Glow</h3>
+              <p class="text-xs text-salonMuted mb-4">Golden honey highlights, soft voluminous hair braids, and dewy peachy nude lip gradients.</p>
+              <button class="service-booking-trigger text-xs font-bold text-salonAccent hover:text-salonGold uppercase tracking-widest flex items-center space-x-1.5" data-service="Bridal Makeup">
+                <span>Inquire Custom Look</span>
+                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+            <div class="vignette-overlay absolute inset-0 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Look 6: Midnight Soirée Glam -->
+        <div class="portfolio-item group reveal-on-scroll reveal-delay-2 bg-white rounded-2xl overflow-hidden shadow-luxury border border-salonBorder transition-transform duration-500 hover:scale-[1.02]" data-category="party">
+          <div class="relative aspect-[3/4] bg-gradient-to-tr from-salonHighlight to-white flex flex-col justify-between p-6">
+            <div class="absolute inset-4 border border-rose-gold/30 rounded-xl pointer-events-none transition-transform duration-500 group-hover:scale-95"></div>
+            
+            <div class="absolute inset-0 flex items-center justify-center p-8 z-10">
+              <svg class="w-20 h-20 text-salonAccent opacity-40 group-hover:scale-110 transition-transform duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.75">
+                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm0 18c-3.3 0-6-2.7-6-6s2.7-6 6-6 6 2.7 6 6-2.7 6-6 6z"/>
+                <circle cx="12" cy="12" r="3" fill="#D4A373" opacity="0.3"/>
+              </svg>
+            </div>
+
+            <div class="relative z-20 flex justify-between items-start border-b border-salonBorder/50 pb-2">
+              <span class="text-[9px] font-mono tracking-widest text-salonMuted">LOOK 06</span>
+              <span class="text-[10px] font-sans font-bold text-salonAccent uppercase tracking-widest">Party Glow</span>
+            </div>
+
+            <div class="relative z-20 pt-16">
+              <h3 class="font-display italic text-2xl text-salonText mb-1">Chic Soirée Glamour</h3>
+              <p class="text-xs text-salonMuted mb-4">Sleek winged liners, sculpted cheekbones, and comfortable satin neutral styling.</p>
+              <button class="service-booking-trigger text-xs font-bold text-salonAccent hover:text-salonGold uppercase tracking-widest flex items-center space-x-1.5" data-service="Party Makeup">
+                <span>Inquire Custom Look</span>
+                <i data-lucide="arrow-right" class="w-3 h-3"></i>
+              </button>
+            </div>
+            <div class="vignette-overlay absolute inset-0 pointer-events-none"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CONTACT & BOOKING SECTION -->
+  <section id="contact" class="py-20 bg-white relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+        
+        <!-- Grid Left: Address & Salon Info -->
+        <div class="lg:col-span-5 space-y-8 reveal-on-scroll">
+          <div>
+            <span class="text-xs tracking-[0.2em] font-bold text-salonAccent uppercase">Connect With Us</span>
+            <h2 class="font-display text-3xl sm:text-4xl font-bold tracking-tight text-salonText mt-2">Sari Bridal Salon</h2>
+            <div class="w-16 h-[2px] bg-salonGold mt-4"></div>
+          </div>
+
+          <p class="text-salonMuted text-sm leading-relaxed">
+            We welcome visitors to experience our clean, high-end bridal studio sanctuary in Latifabad. Feel free to call us or schedule a private booking registration online.
+          </p>
+
+          <!-- Contact Details Block -->
+          <div class="space-y-6">
+            
+            <!-- Address Item -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent mt-0.5">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-sans font-bold text-sm text-salonText">Our Address Location</h4>
+                <p class="text-xs text-salonMuted mt-1 leading-relaxed">
+                  Road, Latifabad Unit 2,<br>
+                  Latifabad, Hyderabad, 71000, Pakistan
+                </p>
+              </div>
+            </div>
+
+            <!-- Phone Item -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent mt-0.5">
+                <i data-lucide="phone-call" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-sans font-bold text-sm text-salonText">Call Center Reservation</h4>
+                <a href="tel:+923189009110" class="text-xs text-salonAccent font-semibold hover:text-salonGold transition-colors mt-1 block">
+                  +92 318 9009110
+                </a>
+              </div>
+            </div>
+
+            <!-- WhatsApp Item -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent mt-0.5">
+                <i data-lucide="message-square" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-sans font-bold text-sm text-salonText">WhatsApp Quick Inquiry</h4>
+                <a href="https://wa.me/923189009110?text=Hello%20Sari%20Bridal%20Salon%2C%20I%20would%20like%20to%20book%20a%20bridal%20consultation." target="_blank" rel="noopener noreferrer" class="text-xs text-salonAccent font-semibold hover:text-salonGold transition-colors mt-1 block flex items-center space-x-1.5">
+                  <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                  <span>+92 318 9009110</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Business Hours Item -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-salonHighlight/60 p-3 rounded-2xl text-salonAccent mt-0.5">
+                <i data-lucide="clock" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-sans font-bold text-sm text-salonText">Studio Business Hours</h4>
+                <p class="text-xs text-salonMuted mt-1">
+                  Monday – Sunday: 11:00 AM – 9:00 PM
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Direct Phone Action buttons -->
+          <div class="pt-4 flex flex-wrap gap-4">
+            <a href="tel:+923189009110" class="flex-1 bg-salonAccent hover:bg-salonGold text-white font-semibold text-center py-3.5 px-6 rounded-full transition-colors flex items-center justify-center space-x-2 text-sm shadow">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              <span>Call Salon Now</span>
+            </a>
+            <a href="https://wa.me/923189009110?text=Hello%20Sari%20Bridal%20Salon%2C%20I%20would%20like%20to%20book%20a%20bridal%20consultation." target="_blank" rel="noopener noreferrer" class="flex-1 bg-green-500 hover:bg-green-600 text-white font-semibold text-center py-3.5 px-6 rounded-full transition-colors flex items-center justify-center space-x-2 text-sm shadow">
+              <i data-lucide="message-square" class="w-4 h-4"></i>
+              <span>WhatsApp Chat</span>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Grid Right: Custom Appointment Registration Form -->
+        <div id="booking-consultation" class="lg:col-span-7 reveal-on-scroll reveal-delay-1 w-full">
+          <div class="luxury-frame bg-salonBgSec/30 rounded-3xl p-6 sm:p-10 border border-salonBorder shadow-luxury">
+            
+            <div class="mb-8">
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-salonText">Request Consultation</h3>
+              <p class="text-xs text-salonMuted mt-1">Please fill in your details and required service. We will review and confirm shortly.</p>
+            </div>
+
+            <!-- REGISTRATION FORM -->
+            <form id="bridal-contact-form" class="space-y-6">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Name -->
+                <div class="flex flex-col space-y-1.5">
+                  <label for="form-name" class="text-xs font-semibold uppercase tracking-wider text-salonText">Full Name *</label>
+                  <input type="text" id="form-name" required class="bg-white border border-salonBorder rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-salonAccent focus:ring-1 focus:ring-salonAccent transition-all" placeholder="Enter your full name">
+                </div>
+                
+                <!-- Phone -->
+                <div class="flex flex-col space-y-1.5">
+                  <label for="form-phone" class="text-xs font-semibold uppercase tracking-wider text-salonText">Phone & WhatsApp *</label>
+                  <input type="tel" id="form-phone" required class="bg-white border border-salonBorder rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-salonAccent focus:ring-1 focus:ring-salonAccent transition-all" placeholder="+92 3xx xxxxxxx">
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <!-- Service Selector -->
+                <div class="flex flex-col space-y-1.5">
+                  <label for="form-service" class="text-xs font-semibold uppercase tracking-wider text-salonText">Select Required Service</label>
+                  <select id="form-service" class="bg-white border border-salonBorder rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-salonAccent focus:ring-1 focus:ring-salonAccent transition-all">
+                    <option value="Bridal Makeup">Bridal Makeup Look</option>
+                    <option value="Engagement Makeup">Engagement Makeup Look</option>
+                    <option value="Walima Makeup">Walima Makeup Look</option>
+                    <option value="Reception Makeup">Reception Makeup Look</option>
+                    <option value="Party Makeup">Party Makeup Styling</option>
+                    <option value="HD Makeup">HD Makeup Specialty</option>
+                    <option value="Hair Styling">Hair Styling Only</option>
+                    <option value="Bridal Hair Styling">Bridal Hair Updo Specialty</option>
+                    <option value="Saree Draping">Saree / Outfit Draping</option>
+                    <option value="Luxury Bridal Consultation">Complimentary Salon Consultation</option>
+                  </select>
+                </div>
+
+                <!-- Desired Wedding Date -->
+                <div class="flex flex-col space-y-1.5">
+                  <label for="form-date" class="text-xs font-semibold uppercase tracking-wider text-salonText">Event / Wedding Date</label>
+                  <input type="date" id="form-date" class="bg-white border border-salonBorder rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-salonAccent focus:ring-1 focus:ring-salonAccent transition-all">
+                </div>
+              </div>
+
+              <!-- Message / Special Requirements -->
+              <div class="flex flex-col space-y-1.5">
+                <label for="form-message" class="text-xs font-semibold uppercase tracking-wider text-salonText">Additional Details / Special Requests</label>
+                <textarea id="form-message" rows="4" class="bg-white border border-salonBorder rounded-xl p-4 text-sm focus:outline-none focus:border-salonAccent focus:ring-1 focus:ring-salonAccent transition-all resize-none" placeholder="Provide any specifications about your outfit, desired colors or timing..."></textarea>
+              </div>
+
+              <!-- Submit button -->
+              <button type="submit" class="w-full bg-salonAccent hover:bg-salonGold text-white font-semibold py-4 rounded-xl transition-all duration-300 hover:shadow-gold-glow flex items-center justify-center text-sm uppercase tracking-widest font-sans">
+                Book Bridal Consultation
+              </button>
+
+            </form>
+
+            <!-- FORM SUCCESS STATE -->
+            <div id="form-success-state" class="hidden flex-col items-center text-center py-12 space-y-6">
+              <div class="w-20 h-20 rounded-full bg-green-100 flex items-center justify-center text-green-500 animate-bounce">
+                <i data-lucide="check-circle-2" class="w-12 h-12"></i>
+              </div>
+              <div class="space-y-2">
+                <h3 class="font-display text-2xl font-bold text-salonText">Consultation Request Registered!</h3>
+                <p class="text-sm text-salonMuted max-w-md">
+                  Thank you for choosing Sari Bridal Salon. Your consultation details have been logged in our registry database.
+                </p>
+              </div>
+              
+              <div class="bg-white border border-salonBorder p-5 rounded-2xl max-w-sm w-full space-y-4">
+                <span class="text-xs font-semibold text-salonAccent uppercase tracking-widest block">Instant Priority Access</span>
+                <p class="text-xs text-salonMuted leading-relaxed">
+                  To bypass wait queues, forward your booking request directly to our customer service WhatsApp line.
+                </p>
+                <a id="dynamic-whatsapp-submit" href="https://wa.me/923189009110" target="_blank" rel="noopener noreferrer" class="w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 px-5 rounded-xl transition-colors flex items-center justify-center space-x-2 text-xs uppercase tracking-widest">
+                  <i data-lucide="message-square" class="w-4 h-4"></i>
+                  <span>Confirm on WhatsApp</span>
+                </a>
+              </div>
+
+              <button id="reset-form-btn" class="text-xs text-salonAccent hover:text-salonGold underline font-medium">
+                Submit Another Consultation Request
+              </button>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- GOOGLE MAPS EMBED -->
+      <div class="mt-20 map-container w-full h-[380px] sm:h-[450px] rounded-3xl overflow-hidden border border-salonBorder relative reveal-on-scroll">
+        <!-- Latifabad Unit 2 Google Map Embed -->
+        <iframe 
+          title="Sari Bridal Salon Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14411.026362544604!2d68.3615438814732!3d25.362758117765103!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394c70a2f4da8999%3A0xc395b12850cd3e43!2sLatifabad%20Unit%202%20Latifabad%2C%20Hyderabad%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v1719438902013!5m2!1sen!2s" 
+          width="100%" 
+          height="100%" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          class="grayscale opacity-90 contrast-125">
+        </iframe>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FLOATING STICKY WHATSAPP COMPONENT -->
+  <a href="https://wa.me/923189009110?text=Hello%20Sari%20Bridal%20Salon%2C%20I%20would%20like%20to%20book%20a%20bridal%20consultation." 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     class="fixed bottom-6 right-6 z-40 bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform duration-300 flex items-center justify-center animate-soft-pulse"
+     title="Chat on WhatsApp"
+     id="sticky-whatsapp-widget">
+    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 0 0 1.335 4.97L2 22l5.233-1.371a9.936 9.936 0 0 0 4.773 1.222h.005c5.505 0 9.989-4.478 9.99-9.984A9.996 9.996 0 0 0 12.012 2zm5.823 14.156c-.258.729-1.503 1.328-2.072 1.385-.563.056-1.118.073-1.841-.162-.447-.145-1.026-.35-1.748-.66-3.072-1.314-5.06-4.444-5.214-4.647-.152-.204-1.251-1.66-1.251-3.167 0-1.507.785-2.247 1.066-2.545.281-.299.615-.373.822-.373.206 0 .412.001.591.01.185.008.431-.072.673.513.249.6.852 2.073.926 2.222.074.149.124.322.025.52-.099.199-.149.322-.297.497-.149.173-.312.387-.446.519-.149.148-.305.31-.132.607.173.298.771 1.272 1.653 2.057.114.1.213.166.321.221.729.588 1.15.766 1.571.947.412.174.65.124.823-.074.173-.199.743-.868.941-1.166.198-.298.397-.248.67-.149.272.099 1.733.818 2.031.967.297.149.495.224.569.348.074.124.074.721-.184 1.45z"/>
+    </svg>
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="bg-salonBgSec pt-16 pb-8 border-t border-salonBorder">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-12 gap-12 mb-12">
+      
+      <!-- Col 1: Brand -->
+      <div class="md:col-span-4 space-y-4">
+        <a href="#" class="flex flex-col items-start group">
+          <span class="font-display text-2xl font-bold tracking-wide text-salonAccent">Sari Bridal</span>
+          <span class="font-sans text-[9px] tracking-[0.25em] uppercase text-salonGold font-semibold -mt-1">Salon & Makeup Studio</span>
+        </a>
+        <p class="text-xs text-salonMuted leading-relaxed max-w-sm">
+          Hyderabad's highly desired editorial bridal cosmetics boutique, elevating traditional style into timeless majestic statements.
+        </p>
+        <!-- Social Icons -->
+        <div class="flex items-center space-x-3 pt-2">
+          <a href="#" class="w-8 h-8 rounded-full border border-salonBorder hover:border-salonAccent text-salonMuted hover:text-salonAccent transition-all flex items-center justify-center bg-white" title="Instagram">
+            <i data-lucide="instagram" class="w-4 h-4"></i>
+          </a>
+          <a href="#" class="w-8 h-8 rounded-full border border-salonBorder hover:border-salonAccent text-salonMuted hover:text-salonAccent transition-all flex items-center justify-center bg-white" title="Facebook">
+            <i data-lucide="facebook" class="w-4 h-4"></i>
+          </a>
+          <a href="https://wa.me/923189009110" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full border border-salonBorder hover:border-salonAccent text-salonMuted hover:text-salonAccent transition-all flex items-center justify-center bg-white" title="WhatsApp">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Quick Links -->
+      <div class="md:col-span-2 space-y-4 text-left">
+        <h4 class="text-xs font-semibold uppercase tracking-widest text-salonText">Quick Links</h4>
+        <nav class="flex flex-col space-y-2.5">
+          <a href="#about" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">About Story</a>
+          <a href="#journey" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Bridal Journey</a>
+          <a href="#why-choose-us" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Why Choose Us</a>
+          <a href="#testimonials" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Bridal Reviews</a>
+          <a href="#portfolio" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Lookbook Portfolio</a>
+        </nav>
+      </div>
+
+      <!-- Col 3: Bridal Services -->
+      <div class="md:col-span-3 space-y-4 text-left">
+        <h4 class="text-xs font-semibold uppercase tracking-widest text-salonText">Bridal Services</h4>
+        <nav class="flex flex-col space-y-2.5">
+          <a href="#services" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Bridal Day Makeup</a>
+          <a href="#services" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Walima & Engagement Looks</a>
+          <a href="#services" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Party & Festive Makeovers</a>
+          <a href="#services" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">HD Airbrush Makeup</a>
+          <a href="#services" class="text-xs text-salonMuted hover:text-salonAccent transition-colors">Bridal Hair Settings</a>
+        </nav>
+      </div>
+
+      <!-- Col 4: Contact info -->
+      <div class="md:col-span-3 space-y-4 text-left">
+        <h4 class="text-xs font-semibold uppercase tracking-widest text-salonText">Studio Location</h4>
+        <div class="space-y-3">
+          <p class="text-xs text-salonMuted leading-relaxed">
+            Road, Latifabad Unit 2,<br>
+            Hyderabad, 71000, Pakistan
+          </p>
+          <div class="flex flex-col space-y-1 pt-1">
+            <span class="text-[10px] uppercase font-semibold text-salonAccent tracking-wider block">Call Reservations:</span>
+            <a href="tel:+923189009110" class="text-xs font-bold text-salonText hover:text-salonAccent transition-colors">+92 318 9009110</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Copyright & Legal -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-salonBorder flex flex-col sm:flex-row justify-between items-center gap-4 text-center">
+      <p class="text-[11px] text-salonMuted font-mono">
+        &copy; 2026 Sari Bridal Salon. All Rights Reserved. Crafted with Luxury Editorial Intent.
+      </p>
+      <div class="flex items-center space-x-6 text-[11px] font-mono text-salonMuted">
+        <span>Google Maps Verified: 4.5 Stars</span>
+        <span>•</span>
+        <span>Latifabad, Hyderabad, PK</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP FLOATING BUTTON -->
+  <button id="back-to-top" 
+          class="fixed bottom-6 left-6 z-40 bg-white hover:bg-salonAccent text-salonAccent hover:text-white border border-salonBorder w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 translate-y-10 pointer-events-none transition-all duration-500 focus:outline-none" 
+          aria-label="Back to top">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
+
+  <!-- External Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>
